@@ -52,7 +52,7 @@ The parts, the assembly and a full demo, including the import into Sparrow Walle
 | 2 x M2 standoffs, 5 mm | In place of the 4 mm ones on the Waveshare board |
 | SeedKeeper smartcard | A JavaCard with the SeedKeeper applet |
 
-Assembled devices and DIY kits: [xmrstreet.store](https://xmrstreet.store)
+Assembled devices, DIY kits and the smartcard board: [xmrstreet.store](https://xmrstreet.store/product/custos-touch/)
 
 ## Build it
 
