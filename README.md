@@ -4,9 +4,9 @@
 off-the-shelf Waveshare RP2350 board.** Around $50-60 in parts.
 
 <p align="center">
-  <img src="docs/device.png" height="420" alt="The finished device showing the Custos home screen: Scan, Seeds, Tools, Settings">
-  &nbsp;&nbsp;&nbsp;
-  <img src="docs/smartcard-board.png" height="420" alt="The smartcard board that plugs onto the back of the Waveshare board">
+  <img src="docs/device.jpg" height="380" alt="The finished device showing the Custos home screen: Scan, Seeds, Tools, Settings">
+  &nbsp;
+  <img src="docs/smartcard-board.jpg" height="380" alt="The smartcard board that plugs onto the back of the Waveshare board">
 </p>
 
 It works much like [SeedSigner](https://seedsigner.com) and Shieldsigner: load a seed, scan a transaction as a QR code,
