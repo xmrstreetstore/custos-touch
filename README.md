@@ -36,7 +36,7 @@ PIN-protected SeedKeeper smartcard. It is the touchscreen sibling of [Custos OS]
 |---|---|
 | [Waveshare RP2350-Touch-LCD-3.5](https://www.waveshare.com/rp2350-touch-lcd-3.5.htm), **camera version** | 3.5" 320x480 touch display, RP2350B, about $30-35 |
 | Smartcard board | Our own design: [`hardware/smartcard-plate`](hardware/smartcard-plate). Full-size cards |
-| OV5640 camera module | A basic module with the longer ribbon cable. See the [note on orientation](#camera-orientation) |
+| [OV5640 camera module](https://www.aliexpress.com/item/1005007298394579.html) | A basic module with the longer ribbon cable. See the [note on orientation](#camera-orientation) |
 | 3.7 V LiPo battery | 800 mAh used here. It has to fit between the two boards. **Check the connector's polarity before plugging it in** |
 | 3D-printed case | [`hardware/enclosure`](hardware/enclosure) |
 | 4 x M2x12 countersunk screws | They hold the case together |
