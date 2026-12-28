@@ -42,7 +42,7 @@ class FakeCam:
     def __init__(self, *a, **k):
         pass
 
-    def capture(self, buf):
+    def capture(self, buf, poll=None):
         q = QR(parts[state["i"] % len(parts)])
         state["i"] += 1
         n = q.size
