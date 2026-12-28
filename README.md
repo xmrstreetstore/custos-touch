@@ -49,12 +49,29 @@ Assembled devices and DIY kits: [xmrstreet.store](https://xmrstreet.store)
 
 1. Order the smartcard board: [instructions](hardware/smartcard-plate/README.md).
 2. Print the case: [instructions](hardware/enclosure/README.md).
-3. Build and install the firmware (below) before closing the case.
+3. Install the firmware (below) before closing the case.
 4. Fix the battery between the boards with double-sided tape, and assemble.
 
 ## Firmware
 
-### Build
+### Install
+
+Download `custos-touch-v0.1.uf2` and `main.py` from the
+[latest release](https://github.com/xmrstreetstore/custos-touch/releases/latest), or build the firmware yourself (below).
+To check the download, compare `sha256sum custos-touch-v0.1.uf2` with `SHA256SUMS` in the release.
+
+1. Hold **BOOT**, tap **RESET**, and release BOOT. The board shows up as a USB drive called `RP2350`.
+2. Copy the `.uf2` file to that drive. The board restarts.
+3. Copy the start-up file with [mpremote](https://docs.micropython.org/en/latest/reference/mpremote.html)
+   (`pip install mpremote`). This is only needed the first time. If you
+   built it yourself, the file is `board/main.py`:
+
+   ```sh
+   mpremote cp main.py :main.py
+   mpremote reset
+   ```
+
+### Build from source
 
 You need Git and Docker, on Linux or macOS:
 
@@ -65,18 +82,6 @@ cd custos-touch
 ```
 
 This fetches the pinned versions of MicroPython and libsecp256k1 and writes `out/custos-touch.uf2`.
-
-### Install
-
-1. Hold **BOOT**, tap **RESET**, and release BOOT. The board shows up as a USB drive called `RP2350`.
-2. Copy `out/custos-touch.uf2` to that drive. The board restarts.
-3. Copy the start-up file with [mpremote](https://docs.micropython.org/en/latest/reference/mpremote.html)
-   (`pip install mpremote`). This is only needed the first time:
-
-   ```sh
-   mpremote cp board/main.py :main.py
-   mpremote reset
-   ```
 
 ### Camera orientation
 
