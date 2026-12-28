@@ -17,6 +17,15 @@ PIN-protected SeedKeeper smartcard. It is the touchscreen sibling of [Custos OS]
 > **Version 0.1 is for testing.** Nobody has independently reviewed this code. Use throwaway or testnet seeds, not
 > real funds. Please read [Security](#security) first.
 
+## Video
+
+The parts, the assembly and a full demo, including the import into Sparrow Wallet:
+
+<p align="center">
+  <a href="https://youtu.be/TJtTZ1miQLw"><img src="docs/video.jpg" width="640" alt="Watch the video on YouTube: DIY Bitcoin signer with a full touchscreen"></a>
+</p>
+<p align="center"><b><a href="https://youtu.be/TJtTZ1miQLw">▶ Watch on YouTube</a></b></p>
+
 ## What it does
 
 - Scan a SeedQR, type 12 or 24 words, or load a seed from a SeedKeeper card
