@@ -1,0 +1,6 @@
+dlbeer/quirc commit 927d680904dc95fdff4cd9d022eb374b438ff8f2
+
+Local change (2026-11-23): identify.c adds a local adaptive threshold (quirc_threshold_mode = 1),
+selected by firmware/cmodules/qrdecode when global Otsu keeps failing. Marked rp2350-signer.
+Local change (2026-11-23): identify.c open3x3(): 3x3 binary opening after thresholding (removes thin
+lines such as SeedQR card grid/frame lines that join finder patterns to their surroundings).

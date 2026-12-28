@@ -1,0 +1,13 @@
+ZBar 0.23.93 (QR code reader only), LGPL-2.1 (LICENSE.md)
+https://github.com/mchehab/zbar/archive/refs/tags/0.23.93.tar.gz
+sha256 212dfab527894b8bcbcc7cd1d43d63f5604a07473d31a5f02889e372614ebe28
+Downloaded 2026-11-23 with the user's approval. SeedSigner (Raspberry Pi) decodes QR codes with ZBar via pyzbar;
+quirc failed on the user's SeedQR plates (printed grid frame next to the finder patterns).
+
+Only the files needed for QR decoding from a Y800 image are kept. Local changes, all marked "rp2350-signer":
+  - zbar/qrcode/binarize.c: qr_binarize() works in place (rolling row buffer) instead of allocating a
+    second full-size image (no RAM for it on the RP2350).
+  - zbar/qrcode/qrdec.c: does not free the (in-place) binarized image.
+  - zbar/qrcode/qrdectxt.c: replaced; returns the raw payload bytes (no iconv on the board).
+  - config.h (in firmware/cmodules/qrdecode): only the QR code reader enabled; malloc/calloc/realloc/free
+    mapped to the decoder's per-frame arena.

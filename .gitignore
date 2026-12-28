@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+/out/
+*.kicad_prl
+*-backups/
+fp-info-cache

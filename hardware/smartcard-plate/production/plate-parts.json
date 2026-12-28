@@ -1,0 +1,365 @@
+[
+ {
+  "ref": "Q2",
+  "side": "F",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "box": [
+   68.025,
+   49.855,
+   71.975,
+   53.345
+  ]
+ },
+ {
+  "ref": "R7",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   72.285,
+   42.625,
+   73.315,
+   44.575
+  ]
+ },
+ {
+  "ref": "C3",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0402_1005Metric",
+  "box": [
+   44.695,
+   43.245,
+   45.705,
+   45.155
+  ]
+ },
+ {
+  "ref": "C10",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0805_2012Metric",
+  "box": [
+   87.775,
+   42.855,
+   89.825,
+   46.345
+  ]
+ },
+ {
+  "ref": "R3",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   42.485,
+   52.425,
+   43.515,
+   54.375
+  ]
+ },
+ {
+  "ref": "H2",
+  "side": "F",
+  "fp": "MountingHole:MountingHole_2.2mm_M2",
+  "box": [
+   79.722,
+   53.254,
+   84.715,
+   58.246
+  ]
+ },
+ {
+  "ref": "H1",
+  "side": "F",
+  "fp": "MountingHole:MountingHole_2.2mm_M2",
+  "box": [
+   79.722,
+   4.254,
+   84.715,
+   9.246
+  ]
+ },
+ {
+  "ref": "C9",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "box": [
+   75.225,
+   43.475,
+   76.775,
+   46.525
+  ]
+ },
+ {
+  "ref": "C5",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0402_1005Metric",
+  "box": [
+   49.295,
+   46.445,
+   50.305,
+   48.355
+  ]
+ },
+ {
+  "ref": "C2",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0402_1005Metric",
+  "box": [
+   45.895,
+   43.245,
+   46.905,
+   45.155
+  ]
+ },
+ {
+  "ref": "C1",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0402_1005Metric",
+  "box": [
+   45.845,
+   52.095,
+   47.755,
+   53.105
+  ]
+ },
+ {
+  "ref": "U2",
+  "side": "F",
+  "fp": "Package_TO_SOT_SMD:SOT-23-6",
+  "box": [
+   77.305,
+   46.255,
+   81.495,
+   49.745
+  ]
+ },
+ {
+  "ref": "R10",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   79.025,
+   51.685,
+   80.975,
+   52.715
+  ]
+ },
+ {
+  "ref": "R4",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   37.625,
+   45.085,
+   39.575,
+   46.115
+  ]
+ },
+ {
+  "ref": "J2",
+  "side": "F",
+  "fp": "rp2350_plate:Amphenol_7712P0225A25LF",
+  "box": [
+   0.005,
+   0.505,
+   34.395,
+   58.895
+  ]
+ },
+ {
+  "ref": "D2",
+  "side": "F",
+  "fp": "LED_SMD:LED_0805_2012Metric",
+  "box": [
+   51.675,
+   42.605,
+   55.125,
+   44.595
+  ]
+ },
+ {
+  "ref": "R1",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   48.085,
+   46.425,
+   49.115,
+   48.375
+  ]
+ },
+ {
+  "ref": "Q1",
+  "side": "F",
+  "fp": "Package_TO_SOT_SMD:SOT-23",
+  "box": [
+   68.025,
+   44.255,
+   71.975,
+   47.745
+  ]
+ },
+ {
+  "ref": "R2",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   39.685,
+   51.225,
+   40.715,
+   53.175
+  ]
+ },
+ {
+  "ref": "U1",
+  "side": "F",
+  "fp": "Package_DFN_QFN:QFN-24-1EP_5x5mm_P0.65mm_EP3.25x3.25mm",
+  "box": [
+   40.825,
+   45.325,
+   47.175,
+   51.675
+  ]
+ },
+ {
+  "ref": "D1",
+  "side": "F",
+  "fp": "Diode_SMD:D_SMA",
+  "box": [
+   82.055,
+   48.405,
+   89.145,
+   51.995
+  ]
+ },
+ {
+  "ref": "L1",
+  "side": "F",
+  "fp": "Inductor_SMD:L_Changjiang_FNR4012S",
+  "box": [
+   82.255,
+   42.305,
+   86.945,
+   46.895
+  ]
+ },
+ {
+  "ref": "R11",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   76.425,
+   51.685,
+   78.375,
+   52.715
+  ]
+ },
+ {
+  "ref": "R6",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   49.625,
+   43.085,
+   51.575,
+   44.115
+  ]
+ },
+ {
+  "ref": "C4",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0402_1005Metric",
+  "box": [
+   37.645,
+   48.895,
+   39.555,
+   49.905
+  ]
+ },
+ {
+  "ref": "C6",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0402_1005Metric",
+  "box": [
+   35.645,
+   45.095,
+   37.555,
+   46.105
+  ]
+ },
+ {
+  "ref": "R8",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   72.425,
+   48.485,
+   74.375,
+   49.515
+  ]
+ },
+ {
+  "ref": "R5",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   35.625,
+   46.885,
+   37.575,
+   47.915
+  ]
+ },
+ {
+  "ref": "C8",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0402_1005Metric",
+  "box": [
+   73.495,
+   42.645,
+   74.505,
+   44.555
+  ]
+ },
+ {
+  "ref": "R9",
+  "side": "F",
+  "fp": "Resistor_SMD:R_0402_1005Metric",
+  "box": [
+   66.485,
+   50.625,
+   67.515,
+   52.575
+  ]
+ },
+ {
+  "ref": "C12",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0603_1608Metric",
+  "box": [
+   65.625,
+   44.475,
+   67.175,
+   47.525
+  ]
+ },
+ {
+  "ref": "C7",
+  "side": "F",
+  "fp": "Capacitor_SMD:C_0402_1005Metric",
+  "box": [
+   37.645,
+   46.895,
+   39.555,
+   47.905
+  ]
+ },
+ {
+  "ref": "J1",
+  "side": "B",
+  "fp": "rp2350_plate:PinHeader_2x16_P2.54mm_Vertical_SMD_XKB_X6521WVS",
+  "box": [
+   25.305,
+   49.685,
+   66.595,
+   58.675
+  ]
+ }
+]
